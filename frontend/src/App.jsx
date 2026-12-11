@@ -22,7 +22,7 @@ import {
 
 import "./App.css";
 
-const API = "http://localhost:5000";
+const API = "https://nourishiq-backend-hynm.onrender.com";
 
 const categories = [
   "Fruits",
